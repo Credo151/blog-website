@@ -1,0 +1,10 @@
+node_modules/
+dist/
+venv/
+.env
+.DS_Store
+*.pyc
+__pycache__/
+postgres_data/
+.env.local
+.vscode/
